@@ -21,7 +21,7 @@ LSPosed hooks brightness changes in the Android system framework. Version 1.1 ta
 - Free and open-source software, without ads.
 
 ### Compatibility and status
-- All devices, LineageOS 17.1 (Android 10).
+- Designed for Android 10 devices. Initially tested on LineageOS 17.1. Compatibility with other devices and ROMs may vary.
 - Magisk, Zygisk and LSPosed required.
 - Manual brightness control was validated in v1.0. The v1.1 inactivity-dimming patch still needs runtime validation. Other devices and ROMs are untested.
 - No measured battery savings or performance benchmarks are available.
