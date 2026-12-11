@@ -62,7 +62,7 @@ O LSPosed intercepta alterações de brilho diretamente no framework do Android.
 - Gratuito, de código aberto e sem anúncios.
 
 ### Compatibilidade e estado do projeto
-- Todos os dispositivos moveis , LineageOS 17.1 (Android 10).
+- Desenvolvido para dispositivos com Android 10. Testado inicialmente no LineageOS 17.1. A compatibilidade com outros            aparelhos e ROMs pode variar.
 - Requer Magisk, Zygisk e LSPosed.
 - O controle manual foi validado na v1.0. O patch de escurecimento por inatividade da v1.1 ainda precisa de validação em execução. Outros aparelhos e ROMs não foram testados.
 - Ainda não há medições de economia de bateria ou desempenho.
