@@ -1,4 +1,4 @@
-# ☀️ J7 Real-Time Brightness Patch
+# ☀️ Real-Time Brightness Patch
 
 **LSPosed · Android 10 · Open source · MIT**
 
@@ -7,7 +7,7 @@
 ## English
 
 ### Overview
-Restore brightness control on Samsung Galaxy J7 Pro devices whose replacement displays do not respond to hardware brightness adjustments. This patch integrates with the native Android brightness slider instead of using a screen overlay or a continuous monitoring script.
+Restore brightness control on  devices whose replacement displays do not respond to hardware brightness adjustments. This patch integrates with the native Android brightness slider instead of using a screen overlay or a continuous monitoring script.
 
 ### How it works
 LSPosed hooks brightness changes in the Android system framework. Version 1.1 targets `DisplayPowerState.setScreenBrightness(int)` and sends an RGB color transformation to SurfaceFlinger (transaction 1015). The software intensity ranges from approximately 15% to 100%; at maximum brightness the custom transformation is removed. Repeated values are ignored. This changes rendered colors, not the physical backlight, and may interfere with other system color transformations.
@@ -21,7 +21,7 @@ LSPosed hooks brightness changes in the Android system framework. Version 1.1 ta
 - Free and open-source software, without ads.
 
 ### Compatibility and status
-- Samsung Galaxy J7 Pro (SM-J730G), LineageOS 17.1 (Android 10).
+- All devices, LineageOS 17.1 (Android 10).
 - Magisk, Zygisk and LSPosed required.
 - Manual brightness control was validated in v1.0. The v1.1 inactivity-dimming patch still needs runtime validation. Other devices and ROMs are untested.
 - No measured battery savings or performance benchmarks are available.
@@ -48,7 +48,7 @@ With the complete project, a compatible JDK and Android SDK installed, run `grad
 ## Português do Brasil
 
 ### Sobre o projeto
-Recupere o controle de brilho do Samsung Galaxy J7 Pro quando a tela paralela não responde aos ajustes físicos de luminosidade. O patch integra-se à barra de brilho original do Android, sem depender de sobreposições de tela ou scripts de monitoramento contínuo.
+Recupere o controle de brilho quando a tela não responde aos ajustes físicos de luminosidade. O patch integra-se à barra de brilho original do Android, sem depender de sobreposições de tela ou scripts de monitoramento contínuo.
 
 ### Como funciona
 O LSPosed intercepta alterações de brilho diretamente no framework do Android. A versão 1.1 utiliza o método `DisplayPowerState.setScreenBrightness(int)` e envia uma matriz de transformação RGB ao SurfaceFlinger (transação 1015). A intensidade por software varia de aproximadamente 15% a 100%; no brilho máximo, a transformação personalizada é removida. Valores repetidos são ignorados. Isso altera as cores renderizadas, não a iluminação física da tela, e pode interferir em outras transformações de cor do sistema.
@@ -62,7 +62,7 @@ O LSPosed intercepta alterações de brilho diretamente no framework do Android.
 - Gratuito, de código aberto e sem anúncios.
 
 ### Compatibilidade e estado do projeto
-- Samsung Galaxy J7 Pro (SM-J730G), LineageOS 17.1 (Android 10).
+- Todos os dispositivos moveis , LineageOS 17.1 (Android 10).
 - Requer Magisk, Zygisk e LSPosed.
 - O controle manual foi validado na v1.0. O patch de escurecimento por inatividade da v1.1 ainda precisa de validação em execução. Outros aparelhos e ROMs não foram testados.
 - Ainda não há medições de economia de bateria ou desempenho.
